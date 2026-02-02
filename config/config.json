@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "spfx-insights-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/spfxInsights/SpfxInsightsWebPart.js",
+          "manifest": "./src/webparts/spfxInsights/SpfxInsightsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SpfxInsightsWebPartStrings": "lib/webparts/spfxInsights/loc/{locale}.js"
+  }
+}

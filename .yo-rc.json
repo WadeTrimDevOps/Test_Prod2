@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.22.1",
+    "libraryName": "spfx-insights",
+    "libraryId": "99ac8f5d-90fc-4451-bd4e-20eded8c180e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "SPFX Insights",
+    "solutionShortDescription": "SPFX Insights description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
